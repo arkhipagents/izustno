@@ -6,245 +6,178 @@
 <meta name="yandex-verification" content="867ce565afb0e498">
 <meta name="msvalidate.01" content="85F87CA345760C2F9073A2161A83FD89">
 <link rel="canonical" href="https://izustno.ru/">
-<title>Аудит видимости бизнеса в нейросетях: Алиса AI, ГигаЧат, ChatGPT | «Изустно»</title>
-<meta name="description" content="Проверяем, кого Алиса AI, ГигаЧат, ChatGPT и DeepSeek советуют в вашей нише, находим, почему среди них нет вас, и даём готовые правки для сайта. Аудит за два рабочих дня.">
+<title>Как попасть в ответы нейросетей: Алиса AI, ГигаЧат, ChatGPT — аудит видимости бизнеса | «Изустно»</title>
+<meta name="description" content="Проверим бесплатно, советуют ли Алиса AI, ГигаЧат, ChatGPT и DeepSeek ваш бизнес, найдём, что мешает, и дадим готовые правки. Аудит за два рабочих дня.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://izustno.ru/">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Изустно">
-<meta property="og:title" content="Нейросети уже советуют вашим клиентам. Пусть советуют вас.">
-<meta property="og:description" content="Аудит видимости бизнеса в Алисе AI, ГигаЧате, ChatGPT и DeepSeek: что мешает нейросетям вас называть и как это исправить.">
+<meta property="og:title" content="Нейросети уже советуют ваших конкурентов">
+<meta property="og:description" content="Проверим бесплатно, называют ли вас Алиса AI, ГигаЧат, ChatGPT и DeepSeek, и покажем, как попасть в их ответы.">
 <meta property="og:image" content="https://izustno.ru/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="«Изустно»: нейросети уже советуют вашим клиентам. Пусть советуют вас.">
+<meta property="og:image:alt" content="«Изустно»: нейросети уже советуют ваших конкурентов">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F6F2EA">
+<meta name="theme-color" content="#F8F5EF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 :root{
-  --paper:#F6F2EA; --paper-2:#EEE8DC; --card:#FFFDF8;
-  --ink:#16130F; --ink-2:#4B453C; --ink-3:#6F6759;
-  --line:#DCD3C3;
-  --accent:#C8341C; --accent-ink:#A52A16; --accent-on-dark:#FF6B4A;
-  --marker:#F5DF6B;
-  --on-dark:#E7E0D3; --on-dark-2:#CFC7B8; --on-dark-3:#B9B0A0;
-  --serif:'Noto Serif Display','Times New Roman',serif;
+  --bg:#F8F5EF; --bg-2:#EFE9DE; --card:#FFFFFF;
+  --ink:#141210; --ink-2:#47423A; --ink-3:#766E62;
+  --line:#E2DACC;
+  --accent:#D2361D; --accent-ink:#A82A15; --accent-soft:#FBE3DC; --accent-on-dark:#FF7255;
+  --marker:#F7E26B;
+  --on-dark:#EDE7DC; --on-dark-2:#C4BCAE;
   --sans:'Onest',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,monospace;
-  --maxw:1240px;
+  --logo:'Noto Serif Display','Times New Roman',serif;
+  --maxw:1200px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit}
 p{margin:0}
-h1,h2,h3{margin:0;font-weight:500}
+h1,h2,h3{margin:0}
 .wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,4vw,48px)}
 .skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:12px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:8px}
+.skip:focus{left:16px;top:12px;z-index:100;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-@media (max-width:600px){p,dd,li{hyphens:auto}.lead,.doc__title,.doc__qtext,.facts__out,.process__why,.foot__motto,.demo__q,.demo__intro,.plan__price,.fact__num{hyphens:manual}}
-
-/* Type */
-.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:22px;font:500 12.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.eyebrow::before{content:"";flex:none;width:8px;height:8px;background:var(--accent);border-radius:2px}
-.eyebrow--dark{color:var(--on-dark-3)}
-.eyebrow--dark::before{background:var(--accent-on-dark)}
-h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.3vw,78px);line-height:1.02;letter-spacing:-.018em;text-wrap:balance}
-h1 em,h2 em{font-style:italic;color:var(--accent)}
-h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
-h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
-.lead{max-width:36em;font-size:clamp(18px,1.45vw,21px);line-height:1.55;color:var(--ink-2);text-wrap:pretty}
-.sec-lead{max-width:32em;font-size:18px;color:var(--ink-2);text-wrap:pretty}
-.sec-head{max-width:860px;margin-bottom:clamp(36px,5vw,64px)}
+.nw{white-space:nowrap}
+h1{font:700 clamp(44px,6.2vw,86px)/.98 var(--sans);letter-spacing:-.035em;text-wrap:balance}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+h2{font:700 clamp(32px,3.8vw,54px)/1.04 var(--sans);letter-spacing:-.03em;text-wrap:balance}
+h3{font:600 21px/1.3 var(--sans);letter-spacing:-.01em}
+h1,h2,h3,.sub,.cta__lead{hyphens:manual}
+@media (max-width:600px){p,li{hyphens:auto}.sub,.cta__lead,.fact__text,.chat p,.chat li{hyphens:manual}}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#fff;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#fff;font:600 17px/1 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s}
 .btn:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
 .btn:active{transform:translateY(1px)}
-.btn--sm{min-height:42px;padding:0 18px;font-size:14.5px}
+.btn--sm{min-height:44px;padding:0 20px;font-size:15px}
 .btn--ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn--ghost:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.btn--ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
 .btn--wide{width:100%}
-.link-arrow{font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
-.link-arrow::after{content:"\00a0→"}
 
 /* Header */
-.top{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid transparent;transition:border-color .2s}
+.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .2s}
 .top.scrolled{border-bottom-color:var(--line)}
-.top__in{display:flex;align-items:center;gap:32px;height:72px}
-.logo{font:500 28px/1 var(--serif);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.top__in{display:flex;align-items:center;gap:32px;height:70px}
+.logo{font:500 28px/1 var(--logo);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
 .logo .q{color:var(--accent)}
-.nav{display:flex;gap:26px;margin-left:auto}
-.nav a{font-size:15px;color:var(--ink-2);text-decoration:none}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{font-size:15.5px;color:var(--ink-2);text-decoration:none}
 .nav a:hover{color:var(--ink)}
-@media (max-width:960px){.nav{display:none}.top__in .btn{margin-left:auto}}
+@media (max-width:860px){.nav{display:none}.top__in .btn{margin-left:auto}}
+@media (max-width:420px){.top__in{gap:12px;height:64px}.logo{font-size:24px}.top__in .btn{min-height:40px;padding:0 14px;font-size:14px}}
 
 /* Hero */
-.hero{padding-block:clamp(24px,3.4vw,48px) clamp(64px,8vw,112px)}
-.hero h1{max-width:15em;margin-bottom:clamp(28px,3.2vw,44px)}
+.hero{padding-block:clamp(24px,4vw,64px) clamp(64px,8vw,104px)}
+.hero h1{max-width:15.5em}
 .hero h1 em{display:block}
-.hero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:start}
-.hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:32px}
-.hero__note{margin-top:18px;font-size:14.5px;color:var(--ink-3)}
-.nets{margin-top:44px;padding-top:18px;border-top:1px solid var(--line)}
-.nets__label{margin-bottom:10px;font:500 11.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.nets__list{display:flex;flex-wrap:wrap;gap:4px 0;margin:0;padding:0;list-style:none;font:500 23px/1.3 var(--serif)}
-.nets__list li:not(:last-child)::after{content:"/";margin-inline:14px;color:var(--line)}
-.nw{white-space:nowrap}
+.hero__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,5vw,80px);align-items:start;margin-top:clamp(28px,3.4vw,48px)}
+.sub{max-width:27em;font-size:clamp(18px,1.55vw,22px);line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
+.hero__note{font-size:15.5px;color:var(--ink-3)}
+.nets{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-size:15.5px;color:var(--ink-3)}
+.nets b{font-weight:600;color:var(--ink)}
 @media (max-width:960px){.hero__grid{grid-template-columns:1fr}}
+@media (max-width:600px){.hero__grid{margin-top:22px}.hero__cta .btn{width:100%}.hero__note{width:100%;text-align:center}}
 
-/* Demo answer */
+/* Example answer */
 .demo{margin:0}
-.demo__card{padding:22px 22px 24px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 1px 0 rgba(22,19,15,.04),0 30px 60px -34px rgba(22,19,15,.38)}
-.demo__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
-.chip{display:inline-block;padding:6px 10px;border:1px solid var(--line);border-radius:999px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.seg{display:inline-flex;padding:4px;background:var(--paper-2);border-radius:999px}
+.chat{padding:20px 20px 22px;background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:0 1px 0 rgba(20,18,16,.04),0 40px 80px -40px rgba(20,18,16,.38)}
+.chat__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.chip{display:inline-block;padding:7px 12px;border:1px solid var(--line);border-radius:999px;font:500 13px/1 var(--sans);color:var(--ink-3)}
+.seg{display:inline-flex;padding:4px;background:var(--bg-2);border-radius:999px}
 .seg__btn{min-height:36px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer;transition:background-color .25s,color .25s}
-.seg__btn[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.demo__q{width:fit-content;max-width:86%;margin-left:auto;padding:13px 17px;background:var(--ink);color:var(--paper);border-radius:18px 18px 4px 18px;font-size:16px;line-height:1.45}
-.demo__a{margin-top:20px}
-.demo__who{display:flex;align-items:center;gap:10px;margin-bottom:12px;font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
-.ai-dot{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--paper-2);color:var(--ink);font:600 11px/1 var(--mono);letter-spacing:0}
-.demo__intro{font-size:16px}
-.demo__lists{display:grid;margin-top:10px}
-.demo__list{grid-area:1/1;margin:0;padding:0;list-style:none;counter-reset:n;transition:opacity .45s ease,transform .45s ease}
-.demo__list li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-top:1px dashed var(--line);font-size:15.5px;line-height:1.45;counter-increment:n}
-.demo__list li::before{content:counter(n);min-width:1em;font:500 12px/1 var(--mono);color:var(--ink-3)}
-.redact{display:inline-block;width:var(--w);height:.85em;vertical-align:-.05em;background:#CEC5B4;border-radius:4px}
-.demo__card[data-state="before"] .demo__list--after,
-.demo__card[data-state="after"] .demo__list--before{opacity:0;transform:translateY(6px);pointer-events:none}
-.demo mark{padding:0 2px;background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 65%/0% 72%;color:inherit;font-weight:600;transition:background-size .7s .25s ease}
-.demo__card[data-state="after"] mark{background-size:100% 72%}
-.demo__flag{margin-top:14px;font:500 12.5px/1.35 var(--mono)}
-.demo__flag--before{color:var(--accent-ink)}
-.demo__flag--after{color:var(--ink-3)}
-.demo__card[data-state="before"] .demo__flag--after,
-.demo__card[data-state="after"] .demo__flag--before{display:none}
-.demo figcaption{max-width:34em;margin-top:14px;font-size:13.5px;line-height:1.5;color:var(--ink-3)}
+.seg__btn[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chat__q{width:fit-content;max-width:88%;margin-left:auto;padding:13px 18px;background:var(--ink);color:#fff;border-radius:20px 20px 6px 20px;font-size:16.5px;line-height:1.4}
+.chat__who{display:flex;align-items:center;gap:10px;margin:20px 0 10px;font-size:14px;font-weight:600;color:var(--ink-3)}
+.ai-dot{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bg-2);color:var(--ink);font:700 11px/1 var(--sans)}
+.chat__intro{font-size:16px}
+.chat__lists{display:grid;margin-top:8px}
+.chat__list{grid-area:1/1;margin:0;padding:0;list-style:none;counter-reset:n;transition:opacity .45s ease,transform .45s ease}
+.chat__list li{display:flex;gap:10px;align-items:baseline;padding:10px 0;border-top:1px dashed var(--line);font-size:15.5px;line-height:1.45;counter-increment:n}
+.chat__list li::before{content:counter(n) ".";min-width:1.2em;font-weight:600;color:var(--ink-3)}
+.redact{display:inline-block;width:var(--w);height:.8em;vertical-align:-.04em;background:#D9D1C3;border-radius:4px}
+.chat[data-state="before"] .chat__list--after,
+.chat[data-state="after"] .chat__list--before{opacity:0;transform:translateY(6px);pointer-events:none}
+.chat mark{padding:0 3px;background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 70%/0% 78%;color:inherit;font-weight:700;transition:background-size .7s .25s ease}
+.chat[data-state="after"] mark{background-size:100% 78%}
+.flag{display:flex;align-items:center;gap:9px;width:fit-content;margin-top:16px;padding:10px 16px;border-radius:999px;font:600 15px/1.2 var(--sans)}
+.flag::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:currentColor}
+.flag--before{background:var(--accent-soft);color:var(--accent-ink)}
+.flag--after{background:#E3F0E1;color:#2D6A33}
+.chat[data-state="before"] .flag--after,
+.chat[data-state="after"] .flag--before{display:none}
+.demo figcaption{margin-top:12px;font-size:13.5px;line-height:1.5;color:var(--ink-3)}
 
-/* Facts */
-.facts{padding-block:clamp(72px,9vw,128px);border-top:1px solid var(--line)}
-.facts__grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
-.fact{padding:28px 28px 8px 0}
-.fact+.fact{padding-left:28px;border-left:1px solid var(--line)}
-.fact__num{margin-bottom:16px;font:500 clamp(48px,5.2vw,72px)/1 var(--serif);letter-spacing:-.02em;white-space:nowrap}
-.fact__text{max-width:20em;color:var(--ink-2)}
-.fact__src{margin-top:16px;font:400 12px/1.4 var(--mono);color:var(--ink-3)}
-.fact__src a{text-decoration-color:var(--line);text-underline-offset:3px}
-.facts__out{max-width:28em;margin-top:clamp(40px,5vw,72px);font:400 clamp(24px,2.4vw,34px)/1.3 var(--serif);text-wrap:pretty}
-@media (max-width:760px){.facts__grid{grid-template-columns:1fr}.fact,.fact+.fact{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}}
+/* Why now */
+.fact{padding-block:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+.fact__h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px clamp(24px,4vw,56px);align-items:center}
+.fact__num{font:700 clamp(72px,9vw,124px)/.9 var(--sans);letter-spacing:-.05em;color:var(--accent)}
+.fact__text{max-width:20em;font:700 clamp(24px,2.6vw,36px)/1.15 var(--sans);letter-spacing:-.02em}
+.fact__more{max-width:36em;margin-top:28px;font-size:clamp(18px,1.4vw,20px);color:var(--ink-2)}
+.fact__src{margin-top:12px;font-size:13.5px;color:var(--ink-3)}
+.fact__src a{text-underline-offset:3px}
+@media (max-width:640px){.fact__h{grid-template-columns:1fr}}
 
-/* Reasons */
-.reasons{padding-block:clamp(72px,9vw,128px);background:var(--paper-2)}
-.reasons__grid,.faq__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
-.reasons__head,.faq__head{position:sticky;top:110px}
-.reasons__head h2{margin-bottom:24px}
-.reasons__list{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
-.reason{display:grid;grid-template-columns:72px 1fr;gap:8px;padding:26px 0 28px;border-bottom:1px solid var(--line)}
-.reason__n{font:italic 500 30px/1 var(--serif);color:var(--accent)}
-.reason h3{margin-bottom:8px;font-size:20px}
-.reason p{color:var(--ink-2)}
-.reason a{text-underline-offset:3px}
-@media (max-width:900px){.reasons__grid,.faq__grid{grid-template-columns:1fr}.reasons__head,.faq__head{position:static}.reason{grid-template-columns:52px 1fr}}
-
-/* Process */
-.process{padding-block:clamp(72px,9vw,128px);background:var(--ink);color:var(--paper)}
-.sec-head--row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end;max-width:none}
-.process__why{font:italic 400 clamp(19px,1.6vw,23px)/1.45 var(--serif);color:var(--on-dark)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0;list-style:none;border-top:1px solid rgba(246,242,234,.25)}
-.step{padding:28px 26px 8px 0}
-.step+.step{padding-left:26px;border-left:1px solid rgba(246,242,234,.14)}
-.step__n{display:inline-grid;place-items:center;width:36px;height:36px;margin-bottom:22px;border:1px solid rgba(246,242,234,.4);border-radius:50%;font:500 14px/1 var(--mono)}
-.step h3{margin-bottom:10px}
-.step p{font-size:16px;color:var(--on-dark-2)}
-@media (max-width:960px){.sec-head--row{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){padding-left:0;border-left:0}}
-@media (max-width:600px){.steps{grid-template-columns:1fr}.step,.step+.step{padding:24px 0;border-left:0;border-bottom:1px solid rgba(246,242,234,.14)}}
-
-/* Deliverables */
-.deliver{padding-block:clamp(72px,9vw,128px)}
-.deliver__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
-.deliver h2{margin-bottom:36px}
-.items{margin:0;border-top:1px solid var(--ink)}
-.item{padding:20px 0;border-bottom:1px solid var(--line)}
-.item dt{margin-bottom:6px;font:600 19px/1.3 var(--sans)}
-.item dd{margin:0;color:var(--ink-2)}
-.doc{position:relative;margin:14px 14px 0 0}
-.doc__back{position:absolute;inset:-14px -14px 14px 14px;background:var(--paper-2);border:1px solid var(--line);border-radius:18px}
-.doc__sheet{position:relative;padding:28px 28px 26px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 60px -36px rgba(22,19,15,.35)}
-.doc__top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line);font:500 11.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.doc__title{margin:18px 0;font:500 28px/1.15 var(--serif)}
-.doc__toc{margin:0 0 22px;padding:0;list-style:none;counter-reset:t;columns:2;column-gap:24px}
-.doc__toc li{display:flex;gap:8px;padding:5px 0;break-inside:avoid;font-size:14px;color:var(--ink-2);counter-increment:t}
-.doc__toc li::before{content:counter(t);font:500 11.5px/1.7 var(--mono);color:var(--accent)}
-.doc__q{padding:16px 16px 6px;background:var(--paper);border-radius:12px}
-.doc__qlabel{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.doc__qtext{margin:8px 0 10px;font:500 19px/1.3 var(--serif)}
-.doc__t{width:100%;border-collapse:collapse;font-size:14px}
-.doc__t th,.doc__t td{padding:8px 8px 8px 0;border-top:1px solid var(--line);text-align:left;vertical-align:baseline}
-.doc__t thead th{border-top:0;font:500 10.5px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
-.doc__t tbody th{font-weight:600;white-space:nowrap}
-.doc__t td:last-child{color:var(--ink-2)}
-.tag{display:inline-block;padding:4px 8px;border-radius:999px;font:600 11.5px/1 var(--mono)}
-.tag--no{background:#F6D9D2;color:var(--accent-ink)}
-.tag--yes{background:var(--ink);color:var(--paper)}
-@media (max-width:960px){.deliver__grid{grid-template-columns:1fr}}
-@media (max-width:520px){.doc__toc{columns:1}.doc__sheet{padding:22px 18px}}
+/* How */
+.how{padding-block:clamp(64px,8vw,112px);background:var(--ink);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(32px,4vw,56px) 0 0;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.22)}
+.step{padding:28px 28px 4px 0}
+.step+.step{padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
+.step__n{display:block;margin-bottom:16px;font:700 15px/1 var(--sans);color:var(--marker)}
+.step h3{margin-bottom:10px;font-size:26px;letter-spacing:-.02em}
+.step p{color:var(--on-dark-2)}
+@media (max-width:860px){.steps{grid-template-columns:1fr}.step,.step+.step{padding:24px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.14)}}
 
 /* Prices */
-.prices{padding-block:clamp(72px,9vw,128px);background:var(--paper-2)}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-.plan{display:flex;flex-direction:column;padding:30px 28px 28px;background:var(--card);border:1px solid var(--line);border-radius:22px}
-.plan--main{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.plan__badge{align-self:flex-start;margin-bottom:18px;padding:6px 10px;background:var(--marker);border-radius:999px;color:var(--ink);font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
-.plan__name{margin-bottom:14px;font:600 20px/1.2 var(--sans)}
-.plan__price{margin-bottom:18px;font:500 clamp(40px,3.6vw,52px)/1 var(--serif);letter-spacing:-.02em;white-space:nowrap}
-.plan__price .from{margin-right:2px;font:400 18px/1 var(--sans);letter-spacing:0;vertical-align:.45em}
-.plan__desc{margin-bottom:14px;color:var(--ink-2)}
-.plan__list{margin:0 0 20px;padding:0;list-style:none}
-.plan__list li{position:relative;padding:8px 0 8px 20px;border-top:1px solid var(--line)}
-.plan__list li::before{content:"";position:absolute;left:0;top:1.05em;width:7px;height:7px;background:var(--accent);border-radius:2px}
-.plan--main .plan__list li{border-top-color:rgba(246,242,234,.16)}
-.plan--main .plan__list li::before{background:var(--accent-on-dark)}
-.plan__time{margin-top:auto;padding-top:14px;margin-bottom:18px;font:500 12.5px/1.2 var(--mono);letter-spacing:.04em;color:var(--ink-3)}
-.plan--main .plan__time{color:var(--on-dark-3)}
+.prices{padding-block:clamp(64px,8vw,112px)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(32px,4vw,48px)}
+.plan{display:flex;flex-direction:column;padding:28px 26px 26px;background:var(--card);border:1px solid var(--line);border-radius:24px}
+.plan--main{background:var(--ink);border-color:var(--ink);color:#fff}
+.plan__name{font:600 19px/1.2 var(--sans)}
+.plan__price{margin:16px 0 14px;font:700 clamp(40px,3.6vw,50px)/1 var(--sans);letter-spacing:-.035em;white-space:nowrap}
+.plan__price .from{margin-right:2px;font:500 19px/1 var(--sans);letter-spacing:0}
+.plan__desc{color:var(--ink-2)}
+.plan--main .plan__desc{color:var(--on-dark-2)}
+.plan__time{margin-top:auto;padding-top:20px;margin-bottom:16px;font-size:14.5px;font-weight:600;color:var(--ink-3)}
+.plan--main .plan__time{color:var(--on-dark-2)}
 .plan .btn{width:100%}
-.watch{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 32px;align-items:center;margin-top:18px;padding:26px 28px;border:1px solid var(--ink);border-radius:22px}
-.watch__name{font:600 20px/1.3 var(--sans)}
-.watch__name span{display:block;margin-top:6px;font:500 30px/1.15 var(--serif)}
-.watch__text{color:var(--ink-2)}
-.fine{margin-top:18px;font-size:14px;color:var(--ink-3)}
-@media (max-width:960px){.plans,.watch{grid-template-columns:1fr}}
+.watch{margin-top:16px;padding:22px 26px;border:1px solid var(--line);border-radius:24px;color:var(--ink-2)}
+.watch b{font-weight:600;color:var(--ink)}
+.fine{margin-top:14px;font-size:14px;color:var(--ink-3)}
+@media (max-width:900px){.plans{grid-template-columns:1fr}}
 
 /* FAQ */
-.faq{padding-block:clamp(72px,9vw,128px)}
-.faq__head .sec-lead{margin-top:22px}
+.faq{padding-block:clamp(64px,8vw,112px);background:var(--bg-2)}
+.faq__grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px);align-items:start}
 .faq__list{border-top:1px solid var(--ink)}
-.qa{border-bottom:1px solid var(--line)}
-.qa summary{display:flex;justify-content:space-between;gap:24px;padding:22px 0;font:600 18.5px/1.4 var(--sans);list-style:none;cursor:pointer}
+.qa{border-bottom:1px solid #D6CDBD}
+.qa summary{display:flex;justify-content:space-between;gap:24px;padding:20px 0;font:600 18.5px/1.4 var(--sans);list-style:none;cursor:pointer}
 .qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"";flex:none;width:14px;height:14px;margin-top:.35em;background:linear-gradient(var(--ink),var(--ink)) center/14px 1.5px no-repeat,linear-gradient(var(--ink),var(--ink)) center/1.5px 14px no-repeat;transition:transform .25s}
+.qa summary::after{content:"";flex:none;width:14px;height:14px;margin-top:.35em;background:linear-gradient(var(--ink),var(--ink)) center/14px 2px no-repeat,linear-gradient(var(--ink),var(--ink)) center/2px 14px no-repeat;transition:transform .25s}
 .qa[open] summary::after{transform:rotate(45deg)}
-.qa__a{padding:0 40px 24px 0;color:var(--ink-2)}
+.qa__a{padding:0 40px 22px 0;color:var(--ink-2)}
+@media (max-width:860px){.faq__grid{grid-template-columns:1fr}}
 
 /* Lead form */
-.cta{padding-block:clamp(72px,9vw,128px);background:var(--ink);color:var(--paper)}
-.cta__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
-.cta h2{margin-bottom:22px}
-.cta__lead{margin-bottom:28px;font-size:19px;color:var(--on-dark)}
-.cta__list{margin:0;padding:0;list-style:none;border-top:1px solid rgba(246,242,234,.25)}
-.cta__list li{position:relative;padding:14px 0 14px 24px;border-bottom:1px solid rgba(246,242,234,.14);color:var(--on-dark)}
-.cta__list li::before{content:"";position:absolute;left:0;top:1.35em;width:8px;height:8px;background:var(--accent-on-dark);border-radius:2px}
-.form{padding:clamp(22px,3vw,34px);background:var(--paper);border-radius:24px;color:var(--ink)}
+.cta{padding-block:clamp(64px,8vw,112px);background:var(--ink);color:#fff}
+.cta__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:center}
+.cta h2 em{color:var(--accent-on-dark)}
+.cta__lead{max-width:26em;margin-top:22px;font-size:19px;color:var(--on-dark-2)}
+.form{padding:clamp(22px,3vw,34px);background:var(--bg);border-radius:24px;color:var(--ink)}
 .field{margin-bottom:16px}
 .field label{display:block;margin-bottom:8px;font:600 14.5px/1.3 var(--sans)}
 .opt{font-weight:400;color:var(--ink-3)}
 .field input{width:100%;min-height:52px;padding:0 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:400 16px/1.2 var(--sans);transition:border-color .2s,box-shadow .2s}
 .field input::placeholder{color:#9D9487}
-.field input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(200,52,28,.18)}
+.field input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(210,54,29,.18)}
 .field input[aria-invalid="true"]{border-color:var(--accent)}
 .err{margin-top:6px;font-size:13.5px;color:var(--accent-ink)}
 .err:empty{display:none}
@@ -253,28 +186,18 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
 .check a,.form__fine a{text-underline-offset:3px}
 .form .btn{margin-top:20px}
 .form__fine{margin-top:14px;font-size:13.5px;color:var(--ink-3)}
-.form__ok h3{margin-bottom:12px;font:500 32px/1.15 var(--serif)}
+.form__ok h3{margin-bottom:12px;font:700 30px/1.15 var(--sans);letter-spacing:-.02em}
 .form__ok p{color:var(--ink-2)}
 .form.is-sent>:not(.form__ok){display:none}
 @media (max-width:960px){.cta__grid{grid-template-columns:1fr}}
 
 /* Footer */
-.foot{padding-block:56px 36px}
-.foot__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:32px}
-.foot__motto{max-width:24em;margin-top:14px;font:italic 400 18px/1.45 var(--serif);color:var(--ink-2)}
-.foot nav,.foot__legal{display:grid;gap:10px;align-content:start;font-size:15px}
-.foot a{color:var(--ink-2);text-decoration:none}
-.foot a:hover{color:var(--ink);text-decoration:underline}
-.foot .logo{color:var(--ink)}
-.foot__bottom{display:flex;justify-content:space-between;gap:24px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-3)}
-.foot__bottom p:last-child{max-width:36em;text-align:right}
-@media (max-width:760px){.foot__grid{grid-template-columns:1fr}.foot__bottom{flex-direction:column}.foot__bottom p:last-child{text-align:left}}
-
-/* Reveal on scroll: only when scripts run and motion is welcome */
-@media (prefers-reduced-motion:no-preference){
-  .js [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
-  .js [data-reveal].in{opacity:1;transform:none}
-}
+.foot{padding-block:48px 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 48px}
+.foot__motto{max-width:26em;margin-top:14px;color:var(--ink-2)}
+.foot__legal{display:grid;gap:10px;align-content:start;font-size:15px;color:var(--ink-3)}
+.foot__legal a{color:var(--ink-2);text-decoration:none}
+.foot__legal a:hover{color:var(--ink);text-decoration:underline}
 </style>
 <script type="application/ld+json">
 {
@@ -381,10 +304,18 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Вы гарантируете, что нейросеть начнёт меня советовать?",
+     "name": "Вы гарантируете, что нейросети начнут меня советовать?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Нет. Ответ собирает сама нейросеть, и он меняется даже от часа к часу, поэтому честно гарантировать место в нём не может никто. Мы находим и убираем причины, по которым вас не называют, и замеряем, как меняются ответы."
+      "text": "Нет, и честно не может никто: нейросеть сама собирает ответ, и он меняется даже от часа к часу. Мы находим и убираем причины, по которым вас не называют, и замеряем, как меняются ответы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему нейросеть не называет мой бизнес?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Обычно дело не в качестве работы. Сайт закрыт для роботов или они видят пустую страницу, на сайте нет понятных данных о компании и ответов на вопросы покупателей, о вас мало пишут Карты, отзывы и каталоги, или сайт далеко в поиске Яндекса, на который опирается Алиса AI."
      }
     },
     {
@@ -392,39 +323,7 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
      "name": "Чем это отличается от продвижения в поиске?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Продвижение в поиске борется за место в списке ссылок. Нейросеть сама выбирает, кого назвать, и опирается на сайты из верхней части поиска, на Карты, отзывы и статьи. Поэтому мы смотрим всё вместе: сайт, поиск и упоминания. За рубежом эту работу называют GEO, у нас её называют оптимизацией под нейросети."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Какие нейросети вы проверяете?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Алису AI в поиске Яндекса и в чате, ГигаЧат, ChatGPT и DeepSeek. Если ваши клиенты пользуются чем-то ещё, добавим."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Аудит делает ИИ-агент. Можно ли ему доверять?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Рутинные проверки и черновик отчёта делает наш ИИ-агент, поэтому быстро и недорого. Каждый вывод перечитывает специалист, а у каждой находки в отчёте указано, откуда она взята."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Нужен ли мне программист?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Для аудита нет. Правки мы отдаём готовыми файлами с понятной инструкцией, их вставит тот, кто обслуживает ваш сайт. А можно заказать внедрение, и тогда всё сделаем мы."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Нужны ли доступы к сайту?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Нет. Мы смотрим на сайт так же, как его видят нейросети, снаружи. Доступ к Яндекс Вебмастеру сделает проверку точнее, но он не обязателен."
+      "text": "Продвижение в поиске борется за место в списке ссылок. Нейросеть сама выбирает, кого назвать, и опирается на сайт, поиск, Карты, отзывы и статьи, поэтому мы смотрим всё вместе. Эту работу называют оптимизацией под нейросети, за рубежом — GEO."
      }
     },
     {
@@ -432,15 +331,23 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
      "name": "Когда будет результат?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Технические правки нейросети замечают, когда заново обойдут сайт, и на это обычно уходят недели. Отзывы и упоминания на других сайтах работают дольше. Поэтому через месяц мы проверяем ответы ещё раз."
+      "text": "Правки на сайте нейросети замечают за несколько недель, отзывы и упоминания работают дольше. Через месяц мы задаём те же вопросы снова и показываем, что изменилось."
      }
     },
     {
      "@type": "Question",
-     "name": "С каким бизнесом вы работаете?",
+     "name": "Что нужно от меня?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "С тем, который выбирают по совету: клиники, ремонт, юристы, школы, рестораны, магазины, услуги для бизнеса. Чем чаще клиент сравнивает несколько вариантов, тем важнее, кого назовёт нейросеть."
+      "text": "Адрес сайта и пара слов о ваших покупателях. Доступы и пароли не нужны. Правки отдаём готовыми файлами, их вставит тот, кто обслуживает ваш сайт."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Кто делает аудит?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Рутинные проверки делает наш ИИ-агент, поэтому быстро и недорого. Каждый вывод перечитывает специалист, а у каждой находки указано, откуда она взята."
      }
     }
    ]
@@ -456,13 +363,11 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
   <div class="wrap top__in">
     <a class="logo" href="#main" aria-label="«Изустно», в начало страницы"><span class="q">«</span>Изустно<span class="q">»</span></a>
     <nav class="nav" aria-label="Разделы">
-      <a href="#pochemu">Почему сейчас</a>
-      <a href="#prichiny">Причины</a>
       <a href="#kak">Как работаем</a>
       <a href="#ceny">Цены</a>
       <a href="#voprosy">Вопросы</a>
     </nav>
-    <a class="btn btn--sm" href="#zayavka">Бесплатная проверка</a>
+    <a class="btn btn--sm" href="#zayavka">Проверить бесплатно</a>
   </div>
 </header>
 
@@ -470,50 +375,43 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
 
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Агентство видимости в нейросетях</p>
-    <h1>Нейросети уже советуют вашим клиентам. <em>Пусть советуют вас.</em></h1>
+    <h1>Нейросети уже советуют <em>ваших конкурентов</em></h1>
     <div class="hero__grid">
     <div class="hero__text">
-      <p class="lead">Люди всё чаще спрашивают не поиск, а Алису AI, ГигаЧат или ChatGPT: «посоветуй стоматологию рядом», «где сделать кухню на заказ». Мы проверяем, кого нейросети называют в вашей нише, находим, почему среди них нет вас, и даём готовые правки для сайта.</p>
+      <p class="sub">Покупатели спрашивают их, к кому пойти, и идут к тем, кого назвали. Проверим бесплатно, есть ли в ответах вы.</p>
       <div class="hero__cta">
         <a class="btn" href="#zayavka">Проверить бесплатно</a>
-        <a class="link-arrow" href="#otchet">Что входит в аудит</a>
+        <p class="hero__note">Ответ за 1 рабочий день</p>
       </div>
-      <p class="hero__note">Короткий разбор пришлём за один рабочий день, туда, где вам удобно.</p>
-      <div class="nets">
-        <p class="nets__label">Проверяем ответы</p>
-        <ul class="nets__list"><li>Алиса AI</li><li>ГигаЧат</li><li>ChatGPT</li><li>DeepSeek</li></ul>
-      </div>
+      <p class="nets">Проверяем <b>Алису AI</b>, <b>ГигаЧат</b>, <b>ChatGPT</b> и&nbsp;<b>DeepSeek</b></p>
     </div>
 
     <figure class="demo">
-      <div class="demo__card" data-state="before" aria-label="Пример ответа нейросети до и после правок">
-        <div class="demo__bar">
+      <div class="chat" data-state="before" aria-label="Пример ответа нейросети до и после правок">
+        <div class="chat__bar">
           <span class="chip">Пример</span>
           <div class="seg" role="group" aria-label="Какой ответ показать">
             <button type="button" class="seg__btn" data-state="before" aria-pressed="true">Сейчас</button>
             <button type="button" class="seg__btn" data-state="after" aria-pressed="false">После правок</button>
           </div>
         </div>
-        <p class="demo__q">Посоветуй, где в Казани сделать кухню на заказ с установкой</p>
-        <div class="demo__a">
-          <div class="demo__who"><span class="ai-dot" aria-hidden="true">ИИ</span>Ответ нейросети</div>
-          <p class="demo__intro">Вот мастерские, которые часто хвалят в отзывах:</p>
-          <div class="demo__lists">
-            <ol class="demo__list demo__list--before">
-              <li><span><span class="redact" style="--w:7.5em" role="img" aria-label="другая мастерская"></span> — кухни из массива, есть свой шоурум</span></li>
-              <li><span><span class="redact" style="--w:5.5em" role="img" aria-label="другая мастерская"></span> — замер и установка входят в цену</span></li>
-              <li><span><span class="redact" style="--w:8.5em" role="img" aria-label="другая мастерская"></span> — много отзывов на Картах</span></li>
-            </ol>
-            <ol class="demo__list demo__list--after" aria-hidden="true">
-              <li><span><mark>Ваша компания</mark> — кухни на заказ за четыре недели, цены есть на сайте</span></li>
-              <li><span><span class="redact" style="--w:7.5em" role="img" aria-label="другая мастерская"></span> — кухни из массива, есть свой шоурум</span></li>
-              <li><span><span class="redact" style="--w:5.5em" role="img" aria-label="другая мастерская"></span> — замер и установка входят в цену</span></li>
-            </ol>
-          </div>
-          <p class="demo__flag demo__flag--before">Вашей компании в ответе нет</p>
-          <p class="demo__flag demo__flag--after">Источники: ваш сайт и карточка на Картах</p>
+        <p class="chat__q">Где в Казани заказать кухню с установкой?</p>
+        <div class="chat__who"><span class="ai-dot" aria-hidden="true">ИИ</span>Ответ нейросети</div>
+        <p class="chat__intro">Вот мастерские, которые хвалят в отзывах:</p>
+        <div class="chat__lists">
+          <ol class="chat__list chat__list--before">
+            <li><span><span class="redact" style="--w:7.5em" role="img" aria-label="другая мастерская"></span> — кухни из массива</span></li>
+            <li><span><span class="redact" style="--w:5.5em" role="img" aria-label="другая мастерская"></span> — замер и установка в цене</span></li>
+            <li><span><span class="redact" style="--w:8.5em" role="img" aria-label="другая мастерская"></span> — много отзывов на Картах</span></li>
+          </ol>
+          <ol class="chat__list chat__list--after" aria-hidden="true">
+            <li><span><mark>Ваша компания</mark> — кухни за четыре недели, цены на сайте</span></li>
+            <li><span><span class="redact" style="--w:7.5em" role="img" aria-label="другая мастерская"></span> — кухни из массива</span></li>
+            <li><span><span class="redact" style="--w:5.5em" role="img" aria-label="другая мастерская"></span> — замер и установка в цене</span></li>
+          </ol>
         </div>
+        <p class="flag flag--before">Вашей компании в ответе нет</p>
+        <p class="flag flag--after">Теперь в ответе вы</p>
       </div>
       <figcaption>Иллюстрация. Место в ответе не гарантирует никто, но причины, по которым вас там нет, почти всегда можно найти и исправить.</figcaption>
     </figure>
@@ -521,180 +419,66 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
   </div>
 </section>
 
-<section class="facts" id="pochemu" aria-labelledby="facts-h">
+<section class="fact" id="pochemu" aria-labelledby="fact-h">
   <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <p class="eyebrow">Почему сейчас</p>
-      <h2 id="facts-h">Поиск превращается в разговор</h2>
-    </div>
-    <div class="facts__grid" data-reveal>
-      <div class="fact">
-        <p class="fact__num">44%</p>
-        <p class="fact__text">запросов в Яндексе получают ответ Алисы AI прямо в поиске</p>
-        <p class="fact__src"><a href="https://yandex.ru/company/news/29-10-2026-01" target="_blank" rel="noopener">Яндекс, итоги III квартала 2026</a></p>
-      </div>
-      <div class="fact">
-        <p class="fact__num">54,8 млн</p>
-        <p class="fact__text">человек каждый месяц пользуются этими ответами</p>
-        <p class="fact__src"><a href="https://yandex.ru/company/news/29-10-2026-01" target="_blank" rel="noopener">Яндекс, итоги III квартала 2026</a></p>
-      </div>
-      <div class="fact">
-        <p class="fact__num">78%</p>
-        <p class="fact__text">пользователей интернета в России обращались к нейросетям за последний год</p>
-        <p class="fact__src"><a href="https://wciom.ru/analytical-reviews/analiticheskii-obzor/neiroseti-v-nashei-zhizni" target="_blank" rel="noopener">ВЦИОМ, июль 2026</a></p>
-      </div>
-    </div>
-    <p class="facts__out" data-reveal>Нейросеть не выдаёт десять ссылок. Она сразу советует нескольких исполнителей, и того, кого нет в ответе, клиент может так и не увидеть.</p>
+    <h2 class="fact__h" id="fact-h"><span class="fact__num">44%</span><span class="fact__text">запросов в Яндексе уже получают ответ Алисы AI прямо в поиске</span></h2>
+    <p class="fact__more">Нейросеть не показывает десять ссылок. Она сразу называет нескольких исполнителей, и остальных покупатель может так и не увидеть.</p>
+    <p class="fact__src">Источник: <a href="https://yandex.ru/company/news/29-10-2026-01" target="_blank" rel="noopener">Яндекс, итоги III квартала 2026</a></p>
   </div>
 </section>
 
-<section class="reasons" id="prichiny" aria-labelledby="reasons-h">
-  <div class="wrap reasons__grid">
-    <div class="reasons__head">
-      <p class="eyebrow">Что мы проверяем</p>
-      <h2 id="reasons-h">Шесть причин, почему нейросеть вас не называет</h2>
-      <p class="sec-lead">Обычно дело не в качестве вашей работы. Нейросеть не может прочитать сайт, не понимает, чем вы занимаетесь, или не находит о вас ни слова на других сайтах. Аудит проверяет каждую из причин.</p>
-    </div>
-    <ol class="reasons__list">
-      <li class="reason" data-reveal><span class="reason__n">01</span><div><h3>Сайт закрыт для роботов</h3><p>Одна строка в служебном файле, и робот Яндекса или ChatGPT не может прочитать ни одной страницы. Владельцы сайтов часто об этом даже не знают.</p></div></li>
-      <li class="reason" data-reveal><span class="reason__n">02</span><div><h3>Робот видит пустую страницу</h3><p>Если текст появляется только после загрузки скриптов, робот может не увидеть ни цен, ни услуг, ни адреса.</p></div></li>
-      <li class="reason" data-reveal><span class="reason__n">03</span><div><h3>Нейросеть не понимает, кто вы</h3><p>На сайте нет разметки, которая на понятном машине языке сообщает: это стоматология, вот адрес, часы работы и цены.</p></div></li>
-      <li class="reason" data-reveal><span class="reason__n">04</span><div><h3>На сайте нет ответов на вопросы клиентов</h3><p>Нейросеть ищет готовый ответ: сколько стоит, как быстро, есть ли гарантия. Если его нет у вас, она возьмёт ответ у конкурента.</p></div></li>
-      <li class="reason" data-reveal><span class="reason__n">05</span><div><h3>О вас молчат другие сайты</h3><p>Нейросети доверяют Картам, отзывам, каталогам и статьям. Если вас там нет или адрес и цены везде разные, вас не назовут.</p></div></li>
-      <li class="reason" data-reveal><span class="reason__n">06</span><div><h3>Сайт далеко в поиске Яндекса</h3><p>Алиса AI, <a href="https://yandex.ru/support/webmaster/ru/alice" target="_blank" rel="noopener">как пишет сам Яндекс</a>, опирается на источники, которые высоко стоят в поиске. Без этой основы попасть в ответ очень трудно.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="process" id="kak" aria-labelledby="process-h">
+<section class="how" id="kak" aria-labelledby="how-h">
   <div class="wrap">
-    <div class="sec-head sec-head--row" data-reveal>
-      <div>
-        <p class="eyebrow eyebrow--dark">Как проходит аудит</p>
-        <h2 id="process-h">Два рабочих дня от заявки до отчёта</h2>
-      </div>
-      <p class="process__why">Рутинные проверки делает наш <span class="nw">ИИ-агент</span>, поэтому быстро и недорого. Каждый вывод перечитывает человек.</p>
-    </div>
-    <ol class="steps" data-reveal>
-      <li class="step"><span class="step__n">1</span><h3>Заявка</h3><p>Вы присылаете адрес сайта и пару слов о клиентах. Доступы и пароли не нужны.</p></li>
-      <li class="step"><span class="step__n">2</span><h3>Вопросы покупателей</h3><p>Составляем 20 вопросов, которые задают ваши клиенты, и задаём их Алисе AI, ГигаЧату, ChatGPT и DeepSeek. Записываем, кого советуют и на какие сайты ссылаются.</p></li>
-      <li class="step"><span class="step__n">3</span><h3>Проверка сайта и упоминаний</h3><p>Агент проверяет доступ для роботов, разметку и тексты, а ещё карточки на Картах, отзывы и каталоги.</p></li>
-      <li class="step"><span class="step__n">4</span><h3>Отчёт</h3><p>Специалист перечитывает каждый вывод, и только потом отчёт уходит к вам вместе с готовыми правками.</p></li>
+    <h2 id="how-h">Как мы помогаем</h2>
+    <ol class="steps">
+      <li class="step"><span class="step__n">01</span><h3>Проверяем</h3><p>Задаём Алисе AI, ГигаЧату, ChatGPT и DeepSeek вопросы ваших покупателей и смотрим, кого они советуют.</p></li>
+      <li class="step"><span class="step__n">02</span><h3>Находим причины</h3><p>Ищем, что мешает нейросетям назвать вас: сайт, отзывы, Карты, каталоги.</p></li>
+      <li class="step"><span class="step__n">03</span><h3>Исправляем</h3><p>Даём готовые правки для сайта и план на 30 дней. Или вносим всё сами.</p></li>
     </ol>
-  </div>
-</section>
-
-<section class="deliver" id="otchet" aria-labelledby="deliver-h">
-  <div class="wrap deliver__grid">
-    <div data-reveal>
-      <p class="eyebrow">Что вы получите</p>
-      <h2 id="deliver-h">Понятный отчёт и готовые правки для сайта</h2>
-      <dl class="items">
-        <div class="item"><dt>Оценка видимости из 100 баллов</dt><dd>и три главные причины, которые её снижают.</dd></div>
-        <div class="item"><dt>20 вопросов и ответы нейросетей</dt><dd>Кого советуют вместо вас и на какие сайты при этом опираются.</dd></div>
-        <div class="item"><dt>Готовые файлы для сайта</dt><dd>Разметка, файл для нейросетей, карта сайта, блок «Вопросы и ответы». Тот, кто обслуживает ваш сайт, вставит их как есть.</dd></div>
-        <div class="item"><dt>План на 30 дней</dt><dd>По неделям: что исправить на сайте и на каких площадках появиться, с точными адресами.</dd></div>
-      </dl>
-    </div>
-    <div class="doc" data-reveal>
-      <div class="doc__back" aria-hidden="true"></div>
-      <div class="doc__sheet" role="img" aria-label="Фрагмент примерного отчёта: содержание и ответы четырёх нейросетей на один вопрос">
-        <div class="doc__top"><span>Аудит видимости в нейросетях</span><span class="chip">Пример</span></div>
-        <p class="doc__title">Кухонная мастерская, Казань</p>
-        <ol class="doc__toc">
-          <li>Итог и три главные находки</li>
-          <li>Что отвечают нейросети</li>
-          <li>Доступ для роботов</li>
-          <li>Разметка и данные о компании</li>
-          <li>Тексты и ответы на вопросы</li>
-          <li>Упоминания на других сайтах</li>
-          <li>Готовые правки</li>
-          <li>План на 30 дней</li>
-        </ol>
-        <div class="doc__q">
-          <p class="doc__qlabel">Вопрос 7 из 20</p>
-          <p class="doc__qtext">«Сколько стоит кухня на заказ в Казани?»</p>
-          <table class="doc__t">
-            <thead><tr><th scope="col">Нейросеть</th><th scope="col">Вас назвали</th><th scope="col">Что ответила</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Алиса AI</th><td><span class="tag tag--no">нет</span></td><td>назвала три другие мастерские</td></tr>
-              <tr><th scope="row">ГигаЧат</th><td><span class="tag tag--no">нет</span></td><td>советует искать на Картах</td></tr>
-              <tr><th scope="row">ChatGPT</th><td><span class="tag tag--no">нет</span></td><td>назвал две сети из Москвы</td></tr>
-              <tr><th scope="row">DeepSeek</th><td><span class="tag tag--yes">да</span></td><td>нашёл вас через каталог</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
 <section class="prices" id="ceny" aria-labelledby="prices-h">
   <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <p class="eyebrow">Цены</p>
-      <h2 id="prices-h">Начните с бесплатной проверки</h2>
-    </div>
-    <div class="plans" data-reveal>
+    <h2 id="prices-h">Начните с бесплатной проверки</h2>
+    <div class="plans">
       <article class="plan">
         <h3 class="plan__name">Экспресс-проверка</h3>
         <p class="plan__price">0 ₽</p>
-        <p class="plan__desc">Пять вопросов ваших клиентов в Алисе AI и ГигаЧате и проверка главных настроек сайта. Покажем, что мешает сильнее всего.</p>
+        <p class="plan__desc">Пять вопросов ваших покупателей в Алисе AI и ГигаЧате и главные ошибки сайта.</p>
         <p class="plan__time">1 рабочий день</p>
-        <a class="btn btn--ghost" href="#zayavka">Заказать проверку</a>
+        <a class="btn btn--ghost" href="#zayavka">Проверить бесплатно</a>
       </article>
       <article class="plan plan--main">
-        <p class="plan__badge">Основная услуга</p>
         <h3 class="plan__name">Аудит</h3>
         <p class="plan__price">14 900 ₽</p>
-        <ul class="plan__list">
-          <li>20 вопросов в четырёх нейросетях</li>
-          <li>проверка сайта, разметки и упоминаний</li>
-          <li>оценка видимости из 100 баллов</li>
-          <li>готовые файлы для сайта</li>
-          <li>план на 30 дней</li>
-        </ul>
+        <p class="plan__desc">20 вопросов в четырёх нейросетях, проверка сайта и упоминаний, оценка видимости из 100 баллов, готовые правки и план на 30 дней.</p>
         <p class="plan__time">2 рабочих дня</p>
         <a class="btn" href="#zayavka">Заказать аудит</a>
       </article>
       <article class="plan">
         <h3 class="plan__name">Аудит и внедрение</h3>
         <p class="plan__price"><span class="from">от</span> 49 900 ₽</p>
-        <p class="plan__desc">Всё, что входит в аудит, но правки вносим мы сами:</p>
-        <ul class="plan__list">
-          <li>правки на сайте</li>
-          <li>карточки на Картах и в каталогах</li>
-          <li>страница «Вопросы и ответы»</li>
-          <li>повторная проверка через месяц</li>
-        </ul>
+        <p class="plan__desc">Всё из аудита, а правки на сайте, в Картах и каталогах вносим сами. Через месяц проверяем ещё раз.</p>
         <p class="plan__time">2–3 недели</p>
         <a class="btn btn--ghost" href="#zayavka">Обсудить</a>
       </article>
     </div>
-    <div class="watch" data-reveal>
-      <p class="watch__name">Наблюдение <span>6 900 ₽ в месяц</span></p>
-      <p class="watch__text">Каждый месяц задаём нейросетям те же 20 вопросов и присылаем, что изменилось: кто появился в ответах, кто пропал и на какие сайты нейросети стали ссылаться.</p>
-    </div>
-    <p class="fine">Цены для одного сайта и одного города. Для нескольких городов или большого каталога посчитаем отдельно.</p>
+    <p class="watch"><b>Наблюдение — 6 900 ₽ в месяц.</b> Каждый месяц задаём нейросетям те же вопросы и присылаем, что изменилось.</p>
+    <p class="fine">Цены для одного сайта и одного города.</p>
   </div>
 </section>
 
 <section class="faq" id="voprosy" aria-labelledby="faq-h">
   <div class="wrap faq__grid">
-    <div class="faq__head">
-      <p class="eyebrow">Вопросы</p>
-      <h2 id="faq-h">Честно о том, что можно и чего нельзя</h2>
-      <p class="sec-lead">Не нашли ответа? Спросите в заявке, ответим вместе с разбором.</p>
-    </div>
+    <h2 id="faq-h">Вопросы</h2>
     <div class="faq__list">
-      <details class="qa"><summary>Вы гарантируете, что нейросеть начнёт меня советовать?</summary><div class="qa__a"><p>Нет. Ответ собирает сама нейросеть, и он меняется даже от часа к часу, поэтому честно гарантировать место в нём не может никто. Мы находим и убираем причины, по которым вас не называют, и замеряем, как меняются ответы.</p></div></details>
-      <details class="qa"><summary>Чем это отличается от продвижения в поиске?</summary><div class="qa__a"><p>Продвижение в поиске борется за место в списке ссылок. Нейросеть сама выбирает, кого назвать, и опирается на сайты из верхней части поиска, на Карты, отзывы и статьи. Поэтому мы смотрим всё вместе: сайт, поиск и упоминания. За рубежом эту работу называют GEO, у нас её называют оптимизацией под нейросети.</p></div></details>
-      <details class="qa"><summary>Какие нейросети вы проверяете?</summary><div class="qa__a"><p>Алису AI в поиске Яндекса и в чате, ГигаЧат, ChatGPT и DeepSeek. Если ваши клиенты пользуются чем-то ещё, добавим.</p></div></details>
-      <details class="qa"><summary>Аудит делает <span class="nw">ИИ-агент</span>. Можно ли ему доверять?</summary><div class="qa__a"><p>Рутинные проверки и черновик отчёта делает наш <span class="nw">ИИ-агент</span>, поэтому быстро и недорого. Каждый вывод перечитывает специалист, а у каждой находки в отчёте указано, откуда она взята.</p></div></details>
-      <details class="qa"><summary>Нужен ли мне программист?</summary><div class="qa__a"><p>Для аудита нет. Правки мы отдаём готовыми файлами с понятной инструкцией, их вставит тот, кто обслуживает ваш сайт. А можно заказать внедрение, и тогда всё сделаем мы.</p></div></details>
-      <details class="qa"><summary>Нужны ли доступы к сайту?</summary><div class="qa__a"><p>Нет. Мы смотрим на сайт так же, как его видят нейросети, снаружи. Доступ к Яндекс Вебмастеру сделает проверку точнее, но он не обязателен.</p></div></details>
-      <details class="qa"><summary>Когда будет результат?</summary><div class="qa__a"><p>Технические правки нейросети замечают, когда заново обойдут сайт, и на это обычно уходят недели. Отзывы и упоминания на других сайтах работают дольше. Поэтому через месяц мы проверяем ответы ещё раз.</p></div></details>
-      <details class="qa"><summary>С каким бизнесом вы работаете?</summary><div class="qa__a"><p>С тем, который выбирают по совету: клиники, ремонт, юристы, школы, рестораны, магазины, услуги для бизнеса. Чем чаще клиент сравнивает несколько вариантов, тем важнее, кого назовёт нейросеть.</p></div></details>
+      <details class="qa"><summary>Вы гарантируете, что нейросети начнут меня советовать?</summary><div class="qa__a"><p>Нет, и честно не может никто: нейросеть сама собирает ответ, и он меняется даже от часа к часу. Мы находим и убираем причины, по которым вас не называют, и замеряем, как меняются ответы.</p></div></details>
+      <details class="qa"><summary>Почему нейросеть не называет мой бизнес?</summary><div class="qa__a"><p>Обычно дело не в качестве работы. Сайт закрыт для роботов или они видят пустую страницу, на сайте нет понятных данных о компании и ответов на вопросы покупателей, о вас мало пишут Карты, отзывы и каталоги, или сайт далеко в поиске Яндекса, на который опирается Алиса AI.</p></div></details>
+      <details class="qa"><summary>Чем это отличается от продвижения в поиске?</summary><div class="qa__a"><p>Продвижение в поиске борется за место в списке ссылок. Нейросеть сама выбирает, кого назвать, и опирается на сайт, поиск, Карты, отзывы и статьи, поэтому мы смотрим всё вместе. Эту работу называют оптимизацией под нейросети, за рубежом — GEO.</p></div></details>
+      <details class="qa"><summary>Когда будет результат?</summary><div class="qa__a"><p>Правки на сайте нейросети замечают за несколько недель, отзывы и упоминания работают дольше. Через месяц мы задаём те же вопросы снова и показываем, что изменилось.</p></div></details>
+      <details class="qa"><summary>Что нужно от меня?</summary><div class="qa__a"><p>Адрес сайта и пара слов о ваших покупателях. Доступы и пароли не нужны. Правки отдаём готовыми файлами, их вставит тот, кто обслуживает ваш сайт.</p></div></details>
+      <details class="qa"><summary>Кто делает аудит?</summary><div class="qa__a"><p>Рутинные проверки делает наш <span class="nw">ИИ-агент</span>, поэтому быстро и недорого. Каждый вывод перечитывает специалист, а у каждой находки указано, откуда она взята.</p></div></details>
     </div>
   </div>
 </section>
@@ -702,14 +486,8 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
 <section class="cta" id="zayavka" aria-labelledby="cta-h">
   <div class="wrap cta__grid">
     <div>
-      <p class="eyebrow eyebrow--dark">Бесплатная экспресс-проверка</p>
-      <h2 id="cta-h">Узнайте, что нейросети говорят о вас</h2>
-      <p class="cta__lead">Пришлём короткий разбор за один рабочий день. Бесплатно и без обязательств.</p>
-      <ul class="cta__list">
-        <li>Пять вопросов ваших клиентов и ответы Алисы AI и ГигаЧата</li>
-        <li>Главные технические проблемы сайта</li>
-        <li>С чего начать в первую очередь</li>
-      </ul>
+      <h2 id="cta-h">Узнайте, что нейросети <em>говорят о вас</em></h2>
+      <p class="cta__lead">Бесплатно и без обязательств. За один рабочий день пришлём, что нейросети отвечают вашим покупателям и с чего начать.</p>
     </div>
     <form class="form" id="lead" novalidate>
       <div class="field">
@@ -731,7 +509,7 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
         <span>Даю <a href="#">согласие на обработку персональных данных</a></span>
       </label>
       <p class="err" id="e-consent" aria-live="polite"></p>
-      <button class="btn btn--wide" type="submit">Получить разбор</button>
+      <button class="btn btn--wide" type="submit">Проверить бесплатно</button>
       <p class="form__fine">Как мы обращаемся с данными: <a href="#">политика обработки персональных данных</a>.</p>
       <div class="form__ok" role="status" hidden>
         <h3>Спасибо!</h3>
@@ -744,33 +522,21 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
 </main>
 
 <footer class="foot">
-  <div class="wrap foot__grid">
+  <div class="wrap foot__in">
     <div>
       <a class="logo" href="#main"><span class="q">«</span>Изустно<span class="q">»</span></a>
-      <p class="foot__motto">Изустно значит «из уст в уста». Раньше так советовали знакомые, теперь советуют и нейросети.</p>
+      <p class="foot__motto">Изустно значит «из уст в уста». Раньше бизнес советовали знакомые, теперь советуют и нейросети.</p>
     </div>
-    <nav aria-label="Разделы внизу страницы">
-      <a href="#pochemu">Почему сейчас</a>
-      <a href="#prichiny">Причины</a>
-      <a href="#kak">Как работаем</a>
-      <a href="#ceny">Цены</a>
-      <a href="#voprosy">Вопросы</a>
-    </nav>
     <div class="foot__legal">
       <a href="#">Политика обработки персональных данных</a>
       <a href="#">Согласие на обработку персональных данных</a>
+      <p>© 2026 «Изустно»</p>
     </div>
-  </div>
-  <div class="wrap foot__bottom">
-    <p>© 2026 «Изустно»</p>
-    <p>Этот сайт сделан по тем же правилам, что мы советуем клиентам: с разметкой для поиска и нейросетей и с ответами на частые вопросы.</p>
   </div>
 </footer>
 
 <script>
 (function(){
-  var root=document.documentElement;
-  root.classList.add('js');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Header hairline once the page scrolls
@@ -778,10 +544,10 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
   var onScroll=function(){top.classList.toggle('scrolled',window.scrollY>8)};
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  // Demo: before / after answer
-  var card=document.querySelector('.demo__card');
+  // Example answer: now / after the fixes
+  var card=document.querySelector('.chat');
   var btns=card.querySelectorAll('.seg__btn');
-  var before=card.querySelector('.demo__list--before'),after=card.querySelector('.demo__list--after');
+  var before=card.querySelector('.chat__list--before'),after=card.querySelector('.chat__list--after');
   function setState(s){
     card.setAttribute('data-state',s);
     btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-state')===s))});
@@ -795,19 +561,12 @@ h3{font:600 19px/1.3 var(--sans);letter-spacing:-.005em}
     var tick=function(){
       if(userTook)return;
       if(visible&&!document.hidden)setState(card.getAttribute('data-state')==='before'?'after':'before');
-      timer=setTimeout(tick,card.getAttribute('data-state')==='after'?5200:3800);
+      timer=setTimeout(tick,card.getAttribute('data-state')==='after'?4200:4800);
     };
-    timer=setTimeout(tick,3500);
+    timer=setTimeout(tick,4800);
   }
 
-  // Reveal sections as they scroll in
-  var items=document.querySelectorAll('[data-reveal]');
-  if(!reduce&&'IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});
-    items.forEach(function(el){io.observe(el)});
-  }else{items.forEach(function(el){el.classList.add('in')})}
-
-  // Lead form. Draft: not connected yet, nothing leaves the page.
+  // Lead form. Not connected yet: nothing leaves the page.
   var form=document.getElementById('lead');
   form.addEventListener('submit',function(ev){
     ev.preventDefault();
